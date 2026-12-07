@@ -21,24 +21,35 @@
 
 ---
 
-<div align="center">
+<table>
+<tr>
+<td align="center" width="50%">
 
 ### Submitted To
 
-**[Teacher's Name]**  
-[Designation]  
-Department of Electrical & Computer Engineering  
+**[Teacher's Name]**
+
+[Designation]
+
+Department of Electrical & Computer Engineering
+
 RUET
 
-<br>
+</td>
+<td align="center" width="50%">
 
 ### Submitted By
 
-**Md. Yousuf**  
-Roll: 2310023  
-Department of Electrical & Computer Engineering  
+**Md. Yousuf**
+
+Roll: 2310023
+
+Series: 23
+
+Department of Electrical & Computer Engineering
+
 RUET
 
-</div>
-
----
+</td>
+</tr>
+</table>
